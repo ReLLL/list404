@@ -1,0 +1,5 @@
+CLI python app to recursively iterate through all web pages of a web site and listing links with 404 or 500 (or similar).     It should list the URL and the link anchor text and link url per line.  HTTP error codes to be scanned can be specified.  Also add a flag to scan for error code in the response text optionally. Some pages can print HTTP error codes in response page instead of a true HTTP code from request response.   
+there should be command line option to output this information to a CSV also.
+This app should work really well, and optionally be multithreaded with a flag to make it fast.  also add an optional delay for some sites that have protection (it should be zero delay as default).
+Make sure to include proper colorful console display.
+Please write simple tests first for this project , and then implement, so you can iterate with help of tests, maybe you can set up a temporary python http server to test http request code response.
